@@ -1,4 +1,7 @@
 # Catálogo de representaciones.
+> [Volver al contenido](https://github.com/juancpenaurbina/ModeloUsos/wiki/Visor-del-modelo-de-estructura-urbana-(MEU))
+
+***
 
 El catálogo de representaciones del Visor MEU tiene como objetivo asignar símbolos a los tipos de representaciones que éste contiene. Los tipos de expresiones geográficas en algunos casos se dividen en un conjunto de categorías, en este caso, el conjunto de categorías se asocia a un conjunto de símbolos. Este catálogo es inspirado en el catalogo de representaciones del mapa de referencia para el Distrito Capital, versión 3.1. 
 De esta manera cualquier usuario podrá implementar una representación exacta a las observadas en el Visor MEU en cualquier software de sistema de información geográfica (SIG).
@@ -26,3 +29,7 @@ En la tabla 1 se muestran los símbolos asociados a las diferentes expresiones g
 ## Representación de variables
 
 La representación de las variables utilizadas en los modelos se debe realizar en la rampa de color Viridis. ![Rampa de color](https://github.com/juancpenaurbina/Usos/blob/master/Viridis.PNG)
+
+***
+
+> [Volver al contenido](https://github.com/juancpenaurbina/ModeloUsos/wiki/Visor-del-modelo-de-estructura-urbana-(MEU))
