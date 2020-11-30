@@ -18,17 +18,11 @@ En la tabla 1 se muestran los símbolos asociados a las diferentes expresiones g
 
 | Expresión   geográfica |   Conjunto de categorías   |                Símbolo                | Ejemplo |
 |:----------------------:|:--------------------------:|:-------------------------------------:|:-------:|
-|        **Polígono**    | Manzanas, lotes y terrenos | Color de relleno: Yucca Yellow.       |         |
-|                        |                            | Tamaño   línea de borde: 0,00         |         |
-|                        |                            | Color de   línea de borde: Sin Color  |         |
-|                        |      UPZ y Municipios      | Color de relleno: Apatite Blue.       |         |
-|                        |                            | Tamaño   línea de borde: 1,00         |         |
-|                        |                            | Color de   línea de borde: Gray 60%   |         |
-|          **Línea**     |          No aplica         | Color: Black                          |         |
-|                        |                            | Tamaño de   línea: 1,00               |         |
-|         **Puntos**     |          No aplica         | Color: Dark Umber                     |         |
-|                        |                            | Tamaño:   4,00                        |         |
-|                        |                            | Angulo:   0,00                        |         |
+|        **Polígono**    | Manzanas, lotes y terrenos | Color de relleno: Yucca Yellow, tamaño   línea de borde: 0,00, color de   línea de borde: Sin Color   |  ![Manzanas](https://github.com/juancpenaurbina/Usos/blob/master/Manzanas.png)       |
+|              **Polígono**          |      UPZ y Municipios      | Color de relleno: Apatite Blue, tamaño   línea de borde: 1,00, color de   línea de borde: Gray 60%        |![UPZ](https://github.com/juancpenaurbina/Usos/blob/master/UPZ.png)         |
+|          **Línea**     |          No aplica         | Color: Black, tamaño de   línea: 1,00   | ![Linea](https://github.com/juancpenaurbina/Usos/blob/master/Linea.png)        |
+|         **Puntos**     |          No aplica         | Color: Dark Umber, tamaño:   4,00, angulo:   0,00 |      ![puntos](https://github.com/juancpenaurbina/Usos/blob/master/Puntos.png)   |
+
 
 
 
