@@ -21,8 +21,8 @@ En la tabla 1 se muestran los símbolos asociados a las diferentes expresiones g
 |        **Polígono**    | Manzanas, lotes y terrenos | Color de relleno: Yucca Yellow, tamaño   línea de borde: 0,00, color de   línea de borde: Sin Color   |  ![Manzanas](https://github.com/juancpenaurbina/Usos/blob/master/Manzanas.png)       |
 |              **Polígono**          |      UPZ y Municipios      | Color de relleno: Apatite Blue, tamaño   línea de borde: 1,00, color de   línea de borde: Gray 60%        |![UPZ](https://github.com/juancpenaurbina/Usos/blob/master/UPZ.png)         |
 |          **Línea**     |          No aplica         | Color: Black, tamaño de   línea: 1,00   | ![Linea](https://github.com/juancpenaurbina/Usos/blob/master/Linea.png)        |
-|         **Puntos**     |          No aplica         | Color: Dark Umber, tamaño:   4,00, angulo:   0,00 |      ![puntos](https://github.com/juancpenaurbina/Usos/blob/master/Puntos.png)   |
+|         **Puntos**     |          No aplica         | Color: Dark Umber, tamaño:   4,00, ángulo:   0,00 |      ![puntos](https://github.com/juancpenaurbina/Usos/blob/master/Puntos.png)   |
 
+## Representación de atributos
 
-
-
+La representación de las variables utilizadas en los modelos se debe realizar en la rampa de color Viridis. ![Rampa de color](https://github.com/juancpenaurbina/Usos/blob/master/Viridis.PNG)
