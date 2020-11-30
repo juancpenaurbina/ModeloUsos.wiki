@@ -23,6 +23,6 @@ En la tabla 1 se muestran los símbolos asociados a las diferentes expresiones g
 |          **Línea**     |          No aplica         | Color: Black, tamaño de   línea: 1,00   | ![Linea](https://github.com/juancpenaurbina/Usos/blob/master/Linea.png)        |
 |         **Puntos**     |          No aplica         | Color: Dark Umber, tamaño:   4,00, ángulo:   0,00 |      ![puntos](https://github.com/juancpenaurbina/Usos/blob/master/Puntos.png)   |
 
-## Representación de atributos
+## Representación de variables
 
 La representación de las variables utilizadas en los modelos se debe realizar en la rampa de color Viridis. ![Rampa de color](https://github.com/juancpenaurbina/Usos/blob/master/Viridis.PNG)
