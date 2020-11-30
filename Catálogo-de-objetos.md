@@ -4,7 +4,9 @@
 
 A continuación se presentan los mapas que se podrán encontrar en la sección [**Visor MEU.**](https://maps.csr.ufmg.br/calculator/?map=&queryid=152&listRepository=Repository&storeurl=https://github.com/juancpenaurbina/ModeloUsos/) Para efectos del entendimiento de los mismos. se presenta en la tabla 2 el nombre del mapa, el nivel de representación geográfico, la unidad de medida en que se representan y una breve descripción.  
 
+## Descripción de los mapas del Visor MEU
 
+Tabla 2. Descripción de los mapas del Visor MEU
 | Mapa                           | Nivel de   representación   | Unidad de   medida                                                                  | Descripción                                                                                                                                 |
 |--------------------------------|-----------------------------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
 | GH:repartidor_hog_3_2035       | UPZ/Municipio               | Cantidad   de hogares                                                               | Cantidad   de hogares estimados a 2035 de ingresos altos.                                                                                   |
