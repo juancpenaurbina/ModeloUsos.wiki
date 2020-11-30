@@ -1,5 +1,7 @@
 # Catálogo de objetos.
 
+> [Volver al contenido](https://github.com/juancpenaurbina/ModeloUsos/wiki/Visor-del-modelo-de-estructura-urbana-(MEU))
+
 ***
 
 A continuación se presentan los mapas que se podrán encontrar en la sección [**Visor MEU.**](https://maps.csr.ufmg.br/calculator/?map=&queryid=152&listRepository=Repository&storeurl=https://github.com/juancpenaurbina/ModeloUsos/) Para efectos del entendimiento de los mismos. se presenta en la tabla 2 el nombre del mapa, el nivel de representación geográfico, la unidad de medida en que se representan y una breve descripción.  
@@ -26,3 +28,8 @@ Tabla 2. Descripción de los mapas del Visor MEU
 | GH:procentaje_ingresos_bajos   | UPZ/Cabecera   de municipio | Porcentaje   de hogares                                                             | porcentaje   de ingresos por UPZ/Cabecera de municipio de ingresos bajos. Fuente encuesta   multiproposito.                                 |
 | GH:mts2_construidos_quintiles  | Manzanas/Lotes/Terrenos     | Metros   cuadrados construidos                                                      | metros   cuadrados construidos por uso a nivel de manzana/lote/terreno. Fuente IDECA e   IGAC.                                              |
 | GH:usopredominante             | Manzanas/Lotes/Terrenos     | Tipo   de uso: Agropecuario, industrial, residencial, dotacional, comercial y otro. | uso   predominante (mayor porcentaje de metros cuadrados) a nivel de   Manzanas/Lotes/Terrenos. Calculos propios con datos de IGAC e IDECA. |
+
+
+***
+
+> [Volver al contenido](https://github.com/juancpenaurbina/ModeloUsos/wiki/Visor-del-modelo-de-estructura-urbana-(MEU))
