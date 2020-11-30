@@ -3,7 +3,8 @@ El visor del modelo de estructura urbana es una herramienta que permite visualiz
 ___
 ## Contenido
 1. [**Catálogo de representaciones.** ](https://github.com/juancpenaurbina/ModeloUsos/wiki/Cat%C3%A1logo-de-representaciones)
-
+   * [Definición y abreviaturas](https://github.com/juancpenaurbina/ModeloUsos/wiki/Cat%C3%A1logo-de-representaciones#definiciones-y-abreviaturas)
+   * [Representación de variables](https://github.com/juancpenaurbina/ModeloUsos/wiki/Cat%C3%A1logo-de-representaciones#representaci%C3%B3n-de-variables)
 2. **Catálogo de objetos.**
 
 3. **Visor MEU.**
